@@ -1,8 +1,12 @@
-from django.shortcuts import render
+# from django.shortcuts import render
 
 # Create your views here.
-from django.shortcuts import render
+from django.shortcuts import render, redirect
 
 
 def index(request):
-    return render(request, 'blog/index.html', context={'body': '<h1>Hello World!</h1>'})
+    return render(request, 'blog/index.html', context={'site': 'mysite.com'})
+
+
+def contact(request):
+    return redirect('blog:about')

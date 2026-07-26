@@ -118,5 +118,9 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 STATICFILES_DIRS = [
-    BASE_DIR / 'my_project_static',  # Путь к папке с общими статическими файлами
+    BASE_DIR / 'staticdir',
+    '/var/www/static/',
+    '/somefolder/'
 ]
+
+STATIC_ROOT = BASE_DIR / 'static' # Папка, в которую будут собраны статические файлы
